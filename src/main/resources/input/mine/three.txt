@@ -1,0 +1,198 @@
+An important consideration when it comes to Search Engine Optimization (or SEO) is that your webpages and content are getting crawled and indexed by various search engines. Without getting indexed, you will not rank in any search query or search pages no matter what you do.
+
+The traffic on your website can be categorized into different types: direct traffic, paid traffic, referral traffic or organic traffic. The organic traffic refers to the traffic that you get from search engines: when users search using a query and your webpages are listed in search results and they click on it. Such traffic has the potential to be quite high when compared to other types and is essentially “free” in terms of money and effort.
+
+why indexing is important?
+Organic traffic is not really “free“. You still have to put a lot of effort into generating good content and getting ranked high up in the search result pages before you get any appreciable amount of traffic. But the potential to generate high volumes of traffic if and when you rank high is the best part of organic traffic. In order for all that to happen, you need to get the website content get indexed in search engines.
+
+For most websites, the search engine or organic traffic can be up to 70% to 80% of their overall traffic. And such traffic is more than half of all internet traffic. So, if you find that your site is not generating enough organic traffic, then it might be time to start investigating why…
+
+First of all, your website should be get crawled and indexed auto-magically if it is publicly available on the internet. It might take some time depending on many factors such as popularity, backlinks, site content etc. But it will happen over time organically as long as you have not mis-configured something.
+
+Is it really online and public?
+The first thing to make sure is that your website is really public and accessible. This might seem like a trivial thing, but you will be surprised by how many novice users does not fully test the website. You should test your website using different machines in different locations.
+
+Use your home computer, work computer, an internet cafe and friend’s computer to see if the website displaying correctly. You can also use different smartphones and different networks to do just the same.
+
+This should allow you to track down any DNS and connectivity issue right out of the gate.
+
+do search engines see it?
+The easiest thing to do is to search using the search engines with very specific keywords or domain names. Pick a couple of long phrases that are unique from your web content and search for them and see if they show up in the search pages. You can also use the domain name of your website as the search query.
+
+If your website is really new, say only a couple of days then give it some more time for it to be indexed. It is not unusual for new websites can take up to several days to show up in search engines.
+
+You can also use some search operators in your query to narrow down the results to the specific website. The search operator site: is a good example that will display only pages from the specific web domain.
+
+add web analytics to your site
+There are several web analytics services, including Google Analytics that allow you to monitor web traffic to your site. Integrating with such services will allow you to monitor not only organic traffic but other traffic channels to better understand what drives traffic or users to your website.
+
+Issues with indexing
+It is still possible to have issue with indexing for a variety of reasons. Once you have verified with some certainty that your website is not getting indexed, you can start to investigate what the exact reason might be. Here are some of the most common reasons:
+
+robots.txt file
+The robots.txt file provides some instructions to the search engine crawlers as to what not to index. It is quite possible that you have accidently left some instructions in there de-indexing your website. It could be left over from the development days or it could just be a typo.
+
+If the robots.txt file is correct and accurate, make sure that correct file is published to the internet. Access the robots.txt file from the network (over internet) using the browser and verify that it is the same file. Alternatively you can use the Google Webmaster Tool to verify the validity of your robots file.
+
+sitemap file
+Another file that aids search engines is the sitemap file. It is recommended that you create an accurate sitemap file to facilitate the correct indexing of all your webpages. The absence of sitemap is usually not the reason that you are not getting indexed. However, having one can increase the probability of getting indexed faster and accurately.
+
+crawler errors
+It is quite possible that search engine crawlers are having issues parsing your web content. This could be any kind of errors, from issues accessing the page to wrong html syntax or tags. You should check for crawler errors in your webmaster tools to see what they might be and fix them.
+
+Such errors will be unique to your website. It is hard to speculate and enumerate all possible scenarios.
+
+.htaccess file
+Another file that can restrict access to your content is the .htaccess file located in your root web folder. Often times this file is used to restrict access to sections of the website or do web redirects of web urls. You should check this file to make sure that everything is correct and accurate as you intended.
+
+meta tags
+There are http meta tags configured for each and every page (or URL) in your website. You should check the webpages to make sure that you are not setting the noindex meta tag in pages accidentally. These are also known as robots meta tag.
+
+When you view the source of the web page, look for something that resembles the examples below in the head section of the webpage. The noindex instructs the search engines not to index the current page, while nofollow instructs them not to follow and index any URLs in the page.
+
+<META NAME="ROBOTS" CONTENT="NOINDEX, NOFOLLOW">
+
+Unless, it is strictly intentional you should remove such tags allowing the robots or crawlers to crawl and index the pages.
+
+http headers
+Just as with the meta tags, you should also check the http headers for your pages. This is another place where you could have configured the no index option, which is read by search bots. The exact header that you should look for is called X-Robots-Tag. An example of such headers is
+
+X-Robots-Tag: noindex
+X-Robots-Tag: googlebot: nofollow
+X-Robots-Tag: otherbot: noindex, nofollow
+
+I am assuming that you do know how to check the http response headers for your pages.
+
+excluded url parameters
+Many search engine crawlers allow you to exclude url parameters (sometimes specific parameters) from the search indexes. If you configure this incorrectly, then there is a possibility that one or many of your web pages which differ in these URL parameters are not getting crawled at all.
+
+Log in to the search console for the appropriate crawler and fix (or remove) url parameters. Most times it is best to leave to the crawlers to figure it out by themselves.
+
+unusual URLs and Ajax related issues
+Many modern day web applications are single page applications where URLs do not change (or at least not often). There are also many technologies that load web URLs and content dynamically without manipulating or modifying the web URLs correctly.
+
+It is quite possible that the search engine crawlers are not smart enough to crawl such websites effectively and efficiently without some guidance and explicit instruction.
+
+blocked URLs
+Many search engines provide you the ability to block certain URLs from being crawled. This is usually configured using a search engine console such as the Google Webmaster Tools and is in addition to the other methods such as robots file, meta tags and http headers.
+
+If you have any such configuration, then double check to make sure that you are not accidently blocking any URLs accidentally.
+
+wrong content syntax
+Both web browsers and crawlers are very flexible and lenient when it comes to HTML syntax. It makes every effort to make sense of the content. However, it is still a good idea to make sure that your web pages are following good practices and are syntactically correct.
+
+You should use a web validation tool to ensure that your web pages are coded correctly.
+
+canonicalization and duplicate content
+It is not uncommon for you to have same or similar content that can be accessed  using several different web urls. In most cases, such content from the same web domain should not cause issues. However, it is your responsibility to make sure that search engines do not interpret it as duplicate content and penalize your website.
+
+You should make sure that different sub-domains of your website resolves to a single domain. Also use canonicalization on your web pages to ensure that the web content is indexed to the correct URL.
+
+page load times and host issues
+Is it possible that your web content takes too long to load causing the crawlers to timeout or abort indexing? You should check the page load time that it takes a webpage to load and ensure that it is reasonable. If you have integrated with an analytics service, then it is very easy to check this. The webmaster tools also provides you with some information as to how long it takes your pages to load.
+
+penalized websites
+It is quite possible that you website or web domain have been penalized by the search engine. This could happen for a variety of reasons. Again, search engine consoles are the best places to check for this. For Google, check the Webmaster Tools service that will display the reasons why pages are not getting indexed and if (and why) you are getting penalized.
+
+These are some common issues that can cause your web content from getting indexed correctly. The above is a checklist of things that you could use to make sure that it is not configuration issue at your end.
+Most modern Linux distros come with one or more desktop environments already installed. These desktop environments, such as KDE and Gnome are very rich in applications that you can usually get by without using any of the commands or command line utilities directly.
+
+You should still know at least some of the basic Linux commands that you can use from the command line in order to use the system effectively. It not only comes in handy when using a desktop, it is extremely useful while working remotely on another machine.
+
+This is a list of the most basic of the Linux commands that you will mostly use everyday. It covers the basic operation such as creating a folder, changing to a particular folder, viewing the list of files, moving files etc. Each of these commands have a plethora of command line options. We will cover just the basic ones for each of them.
+
+cd (change directory)
+The cd command allows you to change your current working directory. Almost all commands have a concept of the working directory where it is executed, which defaults to the user’s current directory when one is not explicitly specified.
+
+When working on a terminal, you are always in a directory whether it be your home directory, root directory or any other. The cd command accepts the directory name as a command line argument, and changes your current working directory. It accepts the argument as either a relative path to the directory or as an absolute path.
+
+bash$ cd /home/lostsaloon/media/
+
+After executing the above command, the current working directory is set to /home/lostsaloon/media. When executed without any argument, the directory is changed to the home directory of the current logged in user.
+
+ls (list contents)
+The ls command lists the contents of the specified directory. It accepts the path to a directory (or a file) as a command line argument. You can specify the path as either a relative path or an absolute path. When no argument is specified, it defaults to the current working directory and displays the contents of that directory.
+
+bash$ ls /home/lostsaloon/media
+
+The above command will display the contents, including files and sub-directories in the folder /home/lostsaloon/media. There are several options available to the ls command that allows you to format the output of the command. The most useful ones are -l (long listing format), -i (inode or index number), -s (size of the file) and -a (all files including hidden files).
+
+bash$ ls -lisa ./media
+
+You can also filter and sort the output based on various file metadata using different command line options.
+
+cp (copy file or directory)
+The cp command copies a file or a directory from one location to another. It takes at least two arguments, the first is the path to the source or an existing file and the next is the path to the target file location. The basic syntax of the command is as below.
+
+bash$ cp <source file path> <target file path>
+
+If the target location already exists, then the file will be overwritten. You do have the option to override this using the -i (interactive mode), which will prompt you if the destination already exists or the -n or –no-clobber option which will not overwrite the destination. Another common option is the -r or –recursive to copy files recursively from a directory to another directory
+
+mv (move file or directory)
+Similar to the cp command above, the mv command will copy the file over to the target or destination and delete the source. This can also be used to rename files. Like the cp commands, it has similar options to overwrite and recursively move files and directories.
+
+bash$ mv <source file path> <target file path>
+
+rm (delete file or directory)
+The rm command can be used to remove files and directories. It takes multiple arguments, each of which is the path to the file(s) to be removed. A directory have to be empty in order for it to be removed and directory removal should have the option -r.
+
+bash$ rm <file path> <path to another file> <path to file>
+
+This will remove all the files that are specified as arguments. You can also regular expressions to match multiple files. The command below will remove all files with jpg extension for the img/ folder.
+
+bash$ rm ./img/*.jpg
+
+In order to remove a directory along with all the contents inside it, use the -f or –force option along with the -r or –recursive option, as below. This will remove the folder named backup/ along with all its contents, including files and sub-directories.
+
+bash$ rm -fr ./img/backup/
+
+mkdir (Create a Directory)
+If you want to create a new directory, then you should use the mkdir command. It takes multiple arguments each of which is the path to the directory you want to create.
+
+bash$ mkdir <path to directory>/<new directory name>
+
+If you specify paths that are more than one level deep then each of the parent directories should already exist, or else the command will fail. For example, if you use the following command
+
+bash$ mkdir ./img/website/test/jpg
+
+then the folder named img/website/test should already exist. In order to force and create all non-existent parent directories you can use the -p or –parents option as below, which will create directories as needed.
+
+bash$ mkdir -p ./img/website/test/jpg
+
+cat (View file contents)
+If you want to view the contents of a file, then you can use the cat command to do so. cat command is usually used to concatenate multiple files to a standard output but it is also a quick and easy way to print files to the console.
+
+bash$ cat <path to file> <path to another file>
+
+There are other commands such as less and more that has better functionality and can be used as well. In order to print the line numbers when the file is displayed , use the -n or –number option.
+
+pwd (Current working directory)
+We have mentioned the concept of the current working directory, also called the current directory or just the working directory. You should always be aware of what your working directory is, otherwise your commands will execute differently than you might expect. For example, you could delete the wrong files in the wrong directory.
+
+You can find the current directory with the pwd command. It takes no arguments and just prints out the absolute path of the current directory.
+
+bash$ pwd
+
+ln (Make links)
+One of the cool features in Linux is the concept of links. There are two types of links, namely hard links and soft links. You can create these links using the ln command. Use the following command to create a link called songs to the music/ folder
+
+bash$ ln -sfn music/ songs
+
+The generic format of the command is shown below. The -s option specifies that the link is a symbolic link.
+
+bash$ ln <path to target> <link name>
+
+man (Manual for a command)
+One of the most important command is the man command, which displays the manual page for the commands. It is pretty much impossible to know and remember all the various options of a command, especially the rarely used ones. Use the man command to see detailed information of a command and to find the appropriate command line options.
+
+bash$ man <command name>
+
+Another command to display the manual is info command, equivalent to the man command.
+
+bash$ info <command name>
+
+There are usually many common features among the Unix commands. Most times you will find that the command line options are similar or serve a very similar purpose in different commands. For example, the -v option is almost always the verbose option, to print a verbose output. The -i option similarly denote an interactive mode or case-sensitiveness and -f is mostly used to force something like a deletion.
+
+Many of the commands take the file or directory path as one or more of its arguments. You can always specify the path as either relative to the working directory or as an absolute path. Also most commands will accept more than one file path as argument when appropriate, as was shown in rm and cat commands examples. In addition, when specifying the path to the file, you can also use regular expressions to match multiple files and folders.
+
+The above set of commands is the very basic of all the commands but also the most useful and regularly used ones. These should at least get you started and help you perform the basic tasks on the system as you learn more.
