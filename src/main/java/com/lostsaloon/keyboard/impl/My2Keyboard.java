@@ -1,8 +1,5 @@
 package com.lostsaloon.keyboard.impl;
 
-import org.apache.logging.log4j.LogManager;
-import org.apache.logging.log4j.Logger;
-
 public class My2Keyboard extends GenericKeyboard {
 
   final char[][] myLayout = new char[][]{
@@ -10,7 +7,6 @@ public class My2Keyboard extends GenericKeyboard {
       {'x', 'X', 'y', 'Y', 'o', 'O', 'u', 'U', ',', '<', 'q', 'Q', 'z', 'Z', '\'', '"', 'l', 'L', 'd', 'D', 'w', 'W', 'j', 'J'},
       {'b', 'B', 'm', 'M', 'k', 'K', 'g', 'G', '=', '+', ' ', ' ', '\\', '|', '/', '?', 'r', 'R', 'v', 'V', 'f', 'F', 'p', 'P'},
       {'1', '!', '2', '@', '3', '#', '4', '$', '5', '%', '[', '{', ']', '}', '6', '^', '7', '&', '8', '*', '9', '(', '0', ')'}};
-  private final Logger logger = LogManager.getLogger();
 
   public My2Keyboard() {
     super("MyTwo");

@@ -81,41 +81,43 @@ public class ErgodoxEZ {
 
 	private void assignFinger(final ErgodoxKey ergodoxKey) {
 		switch (ergodoxKey.getColumn()) {
-		case 0:
-		case 1:
-		case 12:
-		case 13:
-			ergodoxKey.setFinger(3);
-			break;
-		case 2:
-		case 11:
-			ergodoxKey.setFinger(2);
-			break;
-		case 3:
-		case 10:
-			ergodoxKey.setFinger(1);
-			break;
-		case 4:
-		case 5:
-		case 6:
-		case 7:
-		case 8:
-		case 9:
-			ergodoxKey.setFinger(0);
-			break;
+			case 0:
+			case 1:
+			case 12:
+			case 13:
+				ergodoxKey.setFinger(3);
+				break;
+			case 2:
+			case 11:
+				ergodoxKey.setFinger(2);
+				break;
+			case 3:
+			case 10:
+				ergodoxKey.setFinger(1);
+				break;
+			case 4:
+			case 5:
+			case 6:
+			case 7:
+			case 8:
+			case 9:
+				ergodoxKey.setFinger(0);
+				break;
 		}
 	}
 
 	private void assignDifficulty(final ErgodoxKey ergodoxKey) {
-		ergodoxKey.setDifficulty(difficultyList.get((ergodoxKey.getRow() * 14) + ergodoxKey.getColumn()));
+		ergodoxKey.setDifficulty(
+				difficultyList.get((ergodoxKey.getRow() * 14) + ergodoxKey.getColumn()));
 	}
 
 	private void disableKeys(final ErgodoxKey ergodoxKey) {
-		if ((ergodoxKey.getRow() == 2) && ((ergodoxKey.getColumn() == 6) || (ergodoxKey.getColumn() == 7))) {
+		if ((ergodoxKey.getRow() == 2)
+				&& ((ergodoxKey.getColumn() == 6) || (ergodoxKey.getColumn() == 7))) {
 			ergodoxKey.setEnabled(false);
 		} else {
-			ergodoxKey.setEnabled(
-					(ergodoxKey.getRow() != 4) || (ergodoxKey.getColumn() <= 4) || (ergodoxKey.getColumn() >= 9));
+			ergodoxKey.setEnabled((ergodoxKey.getRow() != 4) || (ergodoxKey.getColumn() <= 4)
+					|| (ergodoxKey.getColumn() >= 9));
 		}
 	}
 
@@ -146,8 +148,8 @@ public class ErgodoxEZ {
 	}
 
 	private ErgodoxKey getKey(final String s) {
-		final List<ErgodoxKey> result = Arrays.stream(keyList).flatMap(Arrays::stream).filter(ErgodoxKey::getEnabled)
-				.parallel().filter(key -> {
+		final List<ErgodoxKey> result = Arrays.stream(keyList).flatMap(Arrays::stream)
+				.filter(ErgodoxKey::getEnabled).parallel().filter(key -> {
 					if ((key.getPrimaryKey() != null) && key.getPrimaryKey().equals(s)) {
 						return true;
 					}
@@ -163,13 +165,15 @@ public class ErgodoxEZ {
 	}
 
 	public ErgodoxKey getNextKeyByDifficulty() {
-		final Optional<ErgodoxKey> key = Arrays.stream(keyList).flatMap(Arrays::stream).filter(ErgodoxKey::getEnabled)
-				.filter(k -> (k.getPrimaryKey() == null) || (k.getSecondaryKey() == null)).min((t1, t2) -> {
-					if (t1.getDifficulty().equals(t2.getDifficulty())) {
-						return t1.getRow().compareTo(t2.getRow());
-					}
-					return t1.getDifficulty().compareTo(t2.getDifficulty());
-				});
+		final Optional<ErgodoxKey> key =
+				Arrays.stream(keyList).flatMap(Arrays::stream).filter(ErgodoxKey::getEnabled)
+						.filter(k -> (k.getPrimaryKey() == null) || (k.getSecondaryKey() == null))
+						.min((t1, t2) -> {
+							if (t1.getDifficulty().equals(t2.getDifficulty())) {
+								return t1.getRow().compareTo(t2.getRow());
+							}
+							return t1.getDifficulty().compareTo(t2.getDifficulty());
+						});
 		if (key.isEmpty()) {
 			logger.info("{} does not have a key to assign : {}", getName(), this);
 		}
@@ -177,10 +181,11 @@ public class ErgodoxEZ {
 	}
 
 	public ErgodoxKey getNextKeyByDifficulty(final Integer hand) {
-		final Optional<ErgodoxKey> key = Arrays.stream(keyList).flatMap(Arrays::stream).filter(ErgodoxKey::getEnabled)
-				.filter(ergodoxKey -> ergodoxKey.getHand().equals(hand))
-				.filter(k -> (k.getPrimaryKey() == null) || (k.getSecondaryKey() == null))
-				.min(Comparator.comparing(ErgodoxKey::getDifficulty));
+		final Optional<ErgodoxKey> key =
+				Arrays.stream(keyList).flatMap(Arrays::stream).filter(ErgodoxKey::getEnabled)
+						.filter(ergodoxKey -> ergodoxKey.getHand().equals(hand))
+						.filter(k -> (k.getPrimaryKey() == null) || (k.getSecondaryKey() == null))
+						.min(Comparator.comparing(ErgodoxKey::getDifficulty));
 		if (key.isEmpty()) {
 			logger.info("{} does not have a key to assign : {}", getName(), this);
 		}

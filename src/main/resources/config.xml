@@ -6,6 +6,8 @@
   <directory>/home/leher/bin</directory>
   <directory>/home/leher/workspace/StockScreener/src/main/java</directory>
   <directory>/home/leher/workspace/StockScreener/src/test/java</directory>
+    <directory>/home/leher/workspace/stockone/src/main/java</directory>
+  <directory>/home/leher/workspace/stockone/src/test/java</directory>
   <directory>/home/leher/workspace/DynamicDataBlackBox/src</directory>
   <directory>/home/leher/workspace/KeyboardLayout/src/main/resources/input/other</directory>
   <directory>/home/leher/workspace/KeyboardLayout/src/main/resources/input/mine/</directory>
